@@ -1,16 +1,65 @@
-# React + Vite
+# RueTech Release Helper
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An interactive web application to streamline the RueTech release process, providing step-by-step checklists, dynamic Slack message templates, and quick links to essential tools.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Interactive Checklists**: Covers Production, Migrations, and Pre-prod deployment flows.
+- **Slack Message Helpers**: Automatically formats messages with PR links and version numbers for easy copy-pasting.
+- **Deep Linking**: Direct links to GitHub Release creation and Jenkins jobs.
+- **Visual Progress**: Keep track of completed steps during the deployment window.
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites
 
-## Expanding the ESLint configuration
+- [Node.js](https://nodejs.org/) (v18 or higher recommended)
+- [npm](https://www.npmjs.com/)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Installation
+
+1. Clone the repository (if applicable) or navigate to the project directory.
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+### Development
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+The application will be available at `http://localhost:5173`.
+
+### Production Build
+
+To create a production-ready build:
+
+```bash
+npm run build
+```
+
+The output will be in the `dist/` directory. You can preview the production build locally:
+
+```bash
+npm run preview
+```
+
+## Tech Stack
+
+- **Framework**: [React 19](https://react.dev/)
+- **Build Tool**: [Vite 8](https://vitejs.dev/)
+- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
+- **Icons**: [Lucide React](https://lucide.dev/)
+
+## Deployment Process Guidelines
+
+The app is built based on the RueTech release documentation:
+- One change, one deploy.
+- Tag format: `vYYYY.MM.DD.N`.
+- Windows: 9am–4pm M–Th, 9am–12pm Fri.
+- Fleets: `orca` (Pre-prod), `goat` (Prod).
